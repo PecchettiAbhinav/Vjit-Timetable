@@ -1,0 +1,50 @@
+.mainbox{
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.mainbox img{
+    width: 80px;
+    margin-top: 3px;
+
+}
+body h1{
+    text-align: center;
+}
+.line{
+    width: 100%;
+    color: black;
+    background-color: black;
+    height: 2px;
+}
+
+p{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+}
+.vline{
+    background-color: black;
+    height: 100px;
+    width: 2px;
+    
+}
+.secondtable{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.lunch{
+    background-color: orange;
+
+}
+.tab{
+    background-color: pink;
+}
+.tabcol{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+}
